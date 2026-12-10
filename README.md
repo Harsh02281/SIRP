@@ -66,3 +66,14 @@ D:\xampp\php\php.exe setup\seed_data.php
 - **XAMPP not found:** Ensure XAMPP is installed in `C:\xampp` or `D:\xampp`.
 - **Port 80 in use:** Stop IIS, Skype, or other web servers using port 80, then run `START.bat` again.
 - **Database reset:** Drop `sirp_database` in phpMyAdmin (`http://localhost/phpmyadmin`) and run `START.bat` to re-initialize.
+
+Project: SIRP
+
+Contributor:
+Ayush Chaturvedi
+
+GitHub:
+AyushChaturvedi333
+
+Contribution:
+Project development and documentation.
