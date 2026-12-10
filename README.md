@@ -67,13 +67,9 @@ D:\xampp\php\php.exe setup\seed_data.php
 - **Port 80 in use:** Stop IIS, Skype, or other web servers using port 80, then run `START.bat` again.
 - **Database reset:** Drop `sirp_database` in phpMyAdmin (`http://localhost/phpmyadmin`) and run `START.bat` to re-initialize.
 
-Project: SIRP
+## Contributors
 
-Contributor:
-Ayush Chaturvedi
-
-GitHub:
-AyushChaturvedi333
-
-Contribution:
-Project development and documentation.
+| Contributor | GitHub | Contribution |
+| :--- | :--- | :--- |
+| Harsh | [Harsh02281](https://github.com/Harsh02281) | Project ownership, repository setup, and development |
+| Ayush Chaturvedi | [AyushChaturvedi333](https://github.com/AyushChaturvedi333) | Project development and documentation |
