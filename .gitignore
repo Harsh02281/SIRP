@@ -1,0 +1,6 @@
+.env
+uploads/issues/*
+!uploads/issues/.gitkeep
+*.log
+.DS_Store
+Thumbs.db

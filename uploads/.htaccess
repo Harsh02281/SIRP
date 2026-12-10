@@ -1,0 +1,7 @@
+# Prevent direct execution of uploaded files
+<FilesMatch "\.(php|phtml|php3|php4|php5|php7|phps|cgi|pl|py|jsp|asp|sh|bat|exe)$">
+    Order Allow,Deny
+    Deny from all
+</FilesMatch>
+Options -ExecCGI -Indexes
+RemoveHandler .php .phtml .php3 .php4 .php5 .php7

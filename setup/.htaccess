@@ -1,0 +1,3 @@
+# Protect setup directory from unauthorized access after initialization
+# Access is controlled in PHP (setup/create_admin.php checks if an admin already exists)
+Options -Indexes
